@@ -21,7 +21,6 @@ router.get("/propietarios/gatos", async (req, res) => {
       tipo: "gato",
     }).populate("propietario");
     const listado_propietarios_gatos = gatos.map((gato) => gato.propietario);
-    console.log(listado_propietarios_gatos);
     res.status(200).json(listado_propietarios_gatos);
   } catch (error) {
     res.status(500).json(error);
